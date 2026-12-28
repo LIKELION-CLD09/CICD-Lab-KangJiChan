@@ -28,7 +28,7 @@ class VersionControllerTest {
         mockMvc.perform(get("/api/version"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.version").exists())
-                .andExpect(jsonPath("$.message").exists());
+                .andExpect(jsonPath("$.message").exists())
                 .andExpect(jsonPath("$.color").exists());
     }
 }
