@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이용 안내 | 공유 자원 예약</title>
+  <script src="/booking-theme.js"></script>
+  <link rel="stylesheet" href="/booking.css">
+  <script src="/booking-error.js" defer></script>
+</head>
+<body>
+  <header class="top"><a class="brand" href="/"><span class="mark" aria-hidden="true">▦</span> 공유 자원 예약</a><button type="button" class="secondary" id="theme-toggle" aria-pressed="false">다크 모드</button></header>
+  <main class="error-layout">
+    <section class="error-card" aria-labelledby="error-title">
+      <div class="error-copy">
+        <span id="error-code" class="badge" hidden></span>
+        <h1 id="error-title">요청을 처리할 수 없습니다</h1>
+        <p id="error-message">잠시 후 다시 시도해 주세요.</p>
+        <a id="error-action" class="primary" href="/">홈으로 돌아가기</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
