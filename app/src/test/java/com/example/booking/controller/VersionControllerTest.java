@@ -29,5 +29,6 @@ class VersionControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.version").exists())
                 .andExpect(jsonPath("$.message").exists());
+                .andExpect(jsonPath("$.color").exists());
     }
 }
