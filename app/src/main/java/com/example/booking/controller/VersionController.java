@@ -29,7 +29,7 @@ public class VersionController {
         Map<String, Object> response = new LinkedHashMap<>();
         response.put("version", appVersion);
         response.put("color", appColor);
-        response.put("message", "나는 문어~ 꿈을 꾸는 문어~ 꿈속에서는 무엇이든지 될 수 있어~");
+        response.put("message", "나는 문어~ 꿈을 꾸는 문어~ 꿈속에서는 무엇이든지 될 수 있어~~");
         response.put("hostname", hostname);
         response.put("timestamp", LocalDateTime.now().toString());
         return response;
